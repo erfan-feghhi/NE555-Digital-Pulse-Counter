@@ -196,7 +196,7 @@ The project provided practical experience in:
 
 **Team Members:**
 
-- [Erfan Faghhi](https://github.com/erfan-feghhi)
+- [Erfan Feghhi](https://github.com/erfan-feghhi)
 - [Arghavan Memari](https://github.com/arghavanmemari)
 
 **Course:** Digital Systems  
